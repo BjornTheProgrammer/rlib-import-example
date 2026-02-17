@@ -1,0 +1,2 @@
+[build]
+rustflags = ["--extern", "example_library=../example-library/target/release/libexample_library.rlib"]
